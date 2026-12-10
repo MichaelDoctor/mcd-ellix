@@ -42,8 +42,8 @@ export default function Story() {
           </h2>
           <p className="caps rv d2">
             At MCD Ellix, your session is all about you. Choose from Swedish,
-            Shiatsu and traditional Filipino Hilot massage, or add Ventosa, hot
-            stone, ear candling, body scrubs and salting. Our private rooms are
+            dry massage and traditional Filipino Hilot, or add Ventosa, hot
+            stone, hot compress, ear candling, body scrubs and salting. Our private rooms are
             warm, softly lit and ready the moment you arrive.
           </p>
         </div>

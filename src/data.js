@@ -42,10 +42,15 @@ const HOT_STONE =
   'Smooth, heated basalt stones placed on key points and glided over the body to melt away deep tension and soothe tired muscles.'
 const SWEDISH =
   'A classic, gentle full-body massage using long gliding strokes and light-to-medium kneading to melt away stress and boost relaxation.'
-const SHIATSU =
-  'A soothing blend of warm oil and Japanese acupressure, using rhythmic thumb and palm pressure to release deep tension and restore balance.'
+const SCIATICA =
+  'Traditional targeted therapeutic massage designed to relieve lower back, hip and radiating sciatic nerve pain.'
+const DRY =
+  'Oil-free full-body massage using rhythmic pressure, kneading and stretching to relieve muscle tension.'
+const HOT_COMPRESS = 'Soothing heat pack therapy to relax sore muscles.'
 const EAR_CANDLING =
   'A soothing holistic treatment using a warm, hollow beeswax cone to promote deep relaxation and ease head and sinus tension.'
+
+const MINT_OIL = 'Oil upgrade +₱50: switch any massage oil to soothing, cooling mint oil.'
 
 // Add-ons for the MCD All-In Signature Massage.
 export const addOns = [
@@ -60,17 +65,28 @@ const calacaMenu = [
   {
     id: 'massage',
     label: 'Massage',
-    note: 'Add mint oil to any massage for an additional ₱50.',
+    note: MINT_OIL,
     items: [
       { name: 'MCD All-In Signature Massage', time: '1 hr', price: 1000, note: 'Choose Ventosa, Hot Stone or Ear Candling' },
-      { name: 'Massage with Body Scrub & Salting', time: '1.5 hr', price: 2000 },
-      { name: 'Massage with Body Stretching', time: '1.5 hr', price: 800 },
+      {
+        name: 'Massage with Body Scrub & Salting',
+        time: '1.5 hr',
+        price: 2000,
+        desc: 'Full-body massage paired with an exfoliating scrub and mineral salting treatment to refresh the skin.',
+      },
+      {
+        name: 'Massage with Body Stretching',
+        time: '1.5 hr',
+        price: 800,
+        desc: 'Full-body massage combined with assisted stretching to improve flexibility and relieve stiffness.',
+      },
       { name: 'Swedish Massage', options: [{ time: '1 hr', price: 500 }, { time: '1.5 hr', price: 750 }], desc: SWEDISH },
-      { name: 'Oil Shiatsu Massage', time: '1 hr', price: 700, desc: SHIATSU },
       { name: 'Filipino Style / Hilot', options: [{ time: '1 hr', price: 600 }, { time: '1.5 hr', price: 900 }], desc: HILOT },
+      { name: 'Hilot for Sciatica', options: [{ time: '1 hr', price: 800 }, { time: '1.5 hr', price: 1200 }], desc: SCIATICA },
+      { name: 'Dry Massage', options: [{ time: '1 hr', price: 1000 }, { time: '1.5 hr', price: 1500 }], desc: DRY },
       { name: 'Ventosa (Cupping)', price: 300, desc: VENTOSA },
       { name: 'Hot Stone', price: 400, desc: HOT_STONE },
-      { name: 'Hot Compress', price: 100 },
+      { name: 'Hot Compress', price: 50, desc: HOT_COMPRESS },
       { name: 'Foot Massage', time: '30 min', price: 300 },
       { name: 'Head Massage', time: '30 min', price: 300 },
       { name: 'Hand Massage', time: '30 min', price: 300 },
@@ -102,13 +118,15 @@ const tuyMenu = [
   {
     id: 'massage',
     label: 'Massage',
-    note: 'Add mint oil to any massage for an additional ₱50.',
+    note: MINT_OIL,
     items: [
       { name: 'Massage with Stretching', price: 1000 },
       { name: 'Full Body Massage', options: [{ time: '1 hr', price: 600 }, { time: '1.5 hr', price: 900 }] },
       { name: 'Filipino Style / Hilot', options: [{ time: '1 hr', price: 700 }, { time: '1.5 hr', price: 1000 }], desc: HILOT },
+      { name: 'Hilot for Sciatica', options: [{ time: '1 hr', price: 900 }, { time: '1.5 hr', price: 1350 }], desc: SCIATICA },
+      { name: 'Dry Massage', options: [{ time: '1 hr', price: 1100 }, { time: '1.5 hr', price: 1650 }], desc: DRY },
       { name: 'Hot Stone', price: 400, desc: HOT_STONE },
-      { name: 'Hot Compress', price: 100 },
+      { name: 'Hot Compress', price: 50, desc: HOT_COMPRESS },
       { name: 'Back Massage', time: '30 min', price: 400 },
       { name: 'Foot Massage', time: '30 min', price: 400 },
       { name: 'Head Massage', time: '30 min', price: 400 },
@@ -159,7 +177,7 @@ export const benefits = [
   },
   {
     title: 'Ease aches & tight muscles',
-    body: 'From Shiatsu pressure points to traditional Hilot, our therapists work out knots, stiffness and tired feet.',
+    body: 'From oil-free dry massage to traditional Hilot for sciatica, our therapists work out knots, stiffness and tired feet.',
   },
   {
     title: 'Take care of yourself',
