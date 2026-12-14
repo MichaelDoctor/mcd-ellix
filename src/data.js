@@ -122,7 +122,7 @@ const tuyMenu = [
     items: [
       { name: 'Massage with Stretching', price: 1000 },
       { name: 'Full Body Massage', options: [{ time: '1 hr', price: 600 }, { time: '1.5 hr', price: 900 }] },
-      { name: 'Filipino Style / Hilot', options: [{ time: '1 hr', price: 700 }, { time: '1.5 hr', price: 1000 }], desc: HILOT },
+      { name: 'Filipino Style / Hilot', options: [{ time: '1 hr', price: 700 }, { time: '1.5 hr', price: 1050 }], desc: HILOT },
       { name: 'Hilot for Sciatica', options: [{ time: '1 hr', price: 900 }, { time: '1.5 hr', price: 1350 }], desc: SCIATICA },
       { name: 'Dry Massage', options: [{ time: '1 hr', price: 1100 }, { time: '1.5 hr', price: 1650 }], desc: DRY },
       { name: 'Hot Stone', price: 400, desc: HOT_STONE },
